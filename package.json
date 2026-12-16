@@ -16,10 +16,10 @@
     "postinstall": "rm -rf packages/discovery/node_modules/react packages/discovery/node_modules/react-dom"
   },
   "devDependencies": {
-    "@vtex/fsp-cli": "0.18.5",
-    "@vtex/checkout": "0.16.2",
-    "@faststore/cli": "4.4.0",
-    "@vtex/sales-app": "3.53.7",
+    "@vtex/fsp-cli": "1.1.0",
+    "@vtex/checkout": "0.17.1",
+    "@faststore/cli": "4.12.2",
+    "@vtex/sales-app": "3.55.0",
     "turbo": "2.10.5",
     "autoprefixer": "^10.4.0"
   },
