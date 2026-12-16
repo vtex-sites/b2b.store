@@ -14,7 +14,7 @@ see [Known limitations](#known-limitations) below.
 - Monorepo layout (Turborepo): `packages/discovery` (storefront) +
   `packages/checkout` (FastCheckout customizations), wired together via
   `faststore.json`.
-- `@faststore/cli` `^4.4.0`, `@vtex/faststore-plugin-buyer-portal` `^2.0.9` in
+- `@faststore/cli` `^4.12.2`, `@vtex/faststore-plugin-buyer-portal` `^2.0.72` in
   `packages/discovery`.
 - `discovery.config.js` with the plugin registered and B2B-oriented defaults
   (`hideUnavailableItems: true`, `enableFaststoreMyAccount: true`).
@@ -166,7 +166,7 @@ work at all — independent of the `{ACCOUNT_NAME}` placeholder issue below):
   `@vtex/faststore-plugin-buyer-portal ^1.1.3`, `@faststore/cli ^3.51.0`,
   `experimental.nodeVersion: 20`, and `experimental.refreshToken: true`. This
   template uses the latest published versions instead
-  (`buyer-portal ^2.0.9`, `cli ^4.4.0`, `nodeVersion: 24`,
+  (`buyer-portal ^2.0.72`, `cli ^4.12.2`, `nodeVersion: 24`,
   `refreshToken: false`), matching what the `b2bfaststoredev.store` reference
   account currently runs. **`refreshToken` was not re-verified against the
   Identity team's current guidance** — confirm before relying on it.
